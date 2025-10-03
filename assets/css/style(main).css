@@ -1,0 +1,923 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Removed fade animation that causes white fade out effect */
+}
+
+.indent-1 {
+  text-indent: 1em;
+}
+
+.btn.btn-primary {
+  padding: 10px 23px 10px 23px;
+}
+
+.navbar {
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  z-index: 999;
+}
+
+.navbar-brand {
+  color: white;
+}
+
+.navbar-brand:hover {
+  color: gray;
+}
+
+.active::after {
+  content: " ";
+  display: block;
+  width: 50%;
+  border-top: 0 !important;
+  height: 2px;
+  border-radius: 12px;
+  margin-right: auto;
+  margin-left: auto;
+  transition: all 0.2s;
+}
+
+.active:hover::after {
+  width: 100%;
+}
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+  display: none;
+  position: absolute;
+  left: 100%;
+  top: 0;
+}
+
+.dropdown-submenu.show .dropdown-menu {
+  display: block;
+}
+
+.black-index-navbar {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hamburger_icon.svg/640px-Hamburger_icon.svg.png) !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hamburger_icon_white.svg/2048px-Hamburger_icon_white.svg.png) !important;
+}
+
+.banner {
+  background-image: url("/assets/images/backgrounds/background2.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  z-index: -1;
+}
+
+.banner-item > h2 {
+  font-family: "Inter", serif;
+}
+
+.banner-wrapper {
+  color: white;
+  min-height: 100vh;
+  max-height: 100vh;
+  background-color: rgba(0, 0, 0, 0.615);
+}
+
+.gapper {
+  width: auto;
+  height: 30vh;
+}
+
+.sambutan-div {
+  height: auto;
+  max-height: 100vh;
+  min-height: 240px;
+}
+
+.image-div {
+  height: 320px;
+  width: 430px;
+  border-radius: 12px;
+  background-color: rgb(148, 148, 148);
+  margin: 12px;
+  background-image: url("/assets/images/people/kepala-sekolah.jpeg");
+  background-position: center;
+  filter: brightness(70%);
+  background-size: cover;
+}
+
+.image-div:hover {
+  background-size: 620px;
+  transition: all 0.2s;
+  filter: brightness(50%);
+}
+
+.item-div {
+  margin: 30px 12px 30px 42px !important;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin: 12px 0 12px 0;
+  gap: 12px;
+  min-height: 130px;
+}
+
+.item-div > h3 {
+  max-width: 80%;
+  font-family: "Inter", serif;
+  font-weight: bold;
+}
+
+.item-div > p {
+  width: 80%;
+  color: #363636;
+  font-family: "Open Sans", serif;
+}
+
+.item-div > .btn {
+  max-width: 320px;
+}
+
+.col-2 {
+  width: 60%;
+}
+
+.profil-sekolah {
+  background-color: #f9fbfd;
+}
+
+.profil {
+  height: auto;
+  max-height: fit-content;
+  min-height: 340px;
+}
+
+.text-card {
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.text-card > h3 {
+  font-weight: bold;
+}
+
+.text-card > .btn {
+  max-width: 220px;
+}
+
+.card-item {
+  min-height: 130px;
+  gap: 12px;
+  justify-content: center;
+  margin: 12px;
+}
+
+.card-item > a {
+  text-decoration: none;
+  color: black;
+}
+
+.card-body-profil {
+  width: 230px;
+  border-radius: 12px;
+  height: 170px;
+  max-width: none;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  background-color: white;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.2s;
+}
+
+.card-body-profil:hover {
+  transform: scale(0.98);
+  background-color: rgb(253, 253, 253);
+}
+
+.card-body-profil > i {
+  font-size: 27px;
+}
+
+.card-body-profil > h5 {
+  font-family: "Open Sans", serif;
+  font-weight: bold;
+}
+
+.card-body-profil > p {
+  font-size: 13px;
+  color: gray;
+}
+
+.card-body-profil > span {
+  font-size: 13px;
+  color: gray;
+}
+
+.news-header {
+  margin: 0 0 12px 0;
+}
+
+.news-header > h2 {
+  font-family: "Inter", serif;
+  font-weight: bold;
+  width: 50%;
+}
+
+.main-news-div {
+  min-height: 10vh;
+  padding: 12px;
+  max-height: fit-content;
+}
+
+.news-item {
+  width: 100%;
+  min-height: 280px;
+  height: auto;
+  padding: 0 12px 0 12px;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.news-item:hover {
+  transform: scale(0.98);
+  opacity: 50;
+}
+
+.news-thumbnail {
+  width: 60%;
+  border-radius: 12px;
+  height: 260px;
+  min-width: 190px;
+  max-width: 290px;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  transition: all 0.2s;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.news-thumbnail  img {
+  transform: scale(1.5);
+  width: 100%;
+  height: min-content;
+}
+
+.news-thumbnail > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: -100px;
+  width: 30%;
+  background: linear-gradient(to right, white, transparent 70%);
+  -webkit-text-fill-color: transparent;
+  overflow: hidden;
+}
+
+.news-thumbnail:hover {
+  filter: brightness(70%);
+}
+
+.time-line-news {
+  padding: 12px;
+  height: 260px;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.time-line-news > h3 {
+  font-family: "Inter", serif;
+  font-weight: bold;
+  color: black;
+}
+
+.time-line-news > p {
+  font-family: "Open Sans", serif;
+  color: gray;
+}
+
+.timeline-time {
+  justify-content: space-between;
+  font-family: "Open Sans", serif;
+}
+
+.timeline-time > p {
+  color: black;
+}
+
+.scondary-news-div {
+  min-height: 10vh;
+  max-height: 100vh;
+}
+
+.secondary-item-news {
+  width: 100%;
+  height: auto;
+  min-height: 100px;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.secondary-item-news:hover {
+  transform: scale(0.98);
+  opacity: 50;
+}
+
+.image-secondary-news {
+  width: 20%;
+  min-width: 90px;
+  height: 80px;
+  border-radius: 12px;
+  transition: all 0.2s;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-secondary-news img {
+  width: min-content;
+  height: 100%;
+}
+
+.image-secondary-news:hover {
+  filter: brightness(70%);
+}
+
+.info-secondary-news {
+  padding: 12px;
+  width: 100%;
+  color: gray;
+}
+
+.timeline-time-secondary {
+  justify-content: space-between;
+  width: 100%;
+}
+
+.timeline-time-secondary > p:nth-child(1) {
+  max-width: 230px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.info-secondary-news > h6 {
+  color: black;
+}
+
+.profil-guru-fluid {
+  background-color: #f9fbfd;
+}
+
+.profil-guru {
+  min-height: 230px;
+  max-height: fit-content;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  padding: 12px;
+  align-items: center;
+}
+
+.profil-guru::-webkit-scrollbar {
+  height: 0;
+}
+
+.item-profil-guru {
+  width: fit-content;
+  height: fit-content;
+  padding: 7px;
+  border-radius: 12px;
+  background-color: white;
+  margin: 6px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.item-profil-guru:hover {
+  transform: scale(0.98);
+  opacity: 50;
+}
+
+.thumbnail-item-profil-guru {
+  min-width: 170px;
+  margin: 12px;
+  height: 170px;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  border-radius: 12px;
+  transition: all 0.2s;
+  overflow: hidden;
+}
+
+.thumbnail-item-profil-guru:hover {
+  filter: brightness(70%);
+}
+
+.thumbnail-item-profil-guru > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: -100px;
+  width: 30%;
+  background: linear-gradient(to right, white, transparent 70%);
+  -webkit-text-fill-color: transparent;
+  overflow: hidden;
+}
+
+.item-profil-guru > p {
+  color: gray;
+}
+
+.item-profil-guru > h4 {
+  color: black;
+  text-align: center;
+}
+
+.btn-container {
+  align-items: center;
+  justify-content: center;
+}
+
+.bento-item {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  justify-content: center;
+  color: black;
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.bento-item > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: -100px;
+  width: 30%;
+  background: linear-gradient(to right, white, transparent 70%);
+  -webkit-text-fill-color: transparent;
+  overflow: hidden;
+}
+
+.bento-tall {
+  height: 410px;
+}
+
+.map-container {
+  border-radius: 12px;
+  height: fit-content;
+  overflow: hidden;
+  z-index: -1;
+}
+
+#map {
+  height: 400px;
+}
+
+#contact {
+  background-color: #f9fbfd;
+}
+
+.visi-misi-container {
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.image-thumbnail-visi-misi {
+  min-height: 420px;
+  border-radius: 12px;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  overflow: hidden;
+}
+
+.image-thumbnail-visi-misi > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: -100px;
+  width: 30%;
+  background: linear-gradient(to right, white, transparent 70%);
+  -webkit-text-fill-color: transparent;
+  overflow: hidden;
+}
+
+.decoy-recommendation {
+  width: 100%;
+  height: auto;
+  min-height: 230px;
+  overflow-x: scroll;
+}
+
+.decoy-recommendation::-webkit-scrollbar {
+  height: 0;
+}
+
+.decoy-item-news {
+  width: auto;
+  min-width: 320px;
+  height: fit-content;
+  min-height: 180px;
+  padding: 12px;
+  margin: 12px;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.decoy-item-news > h4 {
+  color: black;
+}
+
+.decoy-item-news:hover {
+  transform: scale(0.98);
+}
+
+.thumbnail-decoy-news {
+  width: 100%;
+  border-radius: 12px;
+  background-color: gray;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  overflow: hidden;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.thumbnail-decoy-news > img {
+  transform: scale(1.2);
+}
+
+.thumbnail-decoy-news:hover {
+  filter: brightness(60%);
+}
+
+.thumbnail-history-container {
+  width: 100%;
+  height: fit-content;
+}
+
+.thumbnail-history {
+  height: 530px;
+  display: flex;
+  margin: 12px 0 12px 0;
+  justify-content: center;
+}
+
+.thumbnail-history-thumb {
+  width: 100%;
+  max-width: 1040px;
+  height: 530px;
+  filter: brightness(80%);
+  background-color: rgb(240, 240, 240);
+  overflow: hidden;
+}
+
+.thumbnail-history-thumb > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: -100px;
+  width: 30%;
+  background: linear-gradient(to right, white, transparent 70%);
+  -webkit-text-fill-color: transparent;
+  overflow: hidden;
+}
+
+#toc {
+  padding: 12px;
+  max-width: 430px;
+  border-radius: 12px;
+  background-color: rgb(249, 249, 249);
+  border: 1px solid rgb(240, 240, 240);
+}
+
+.ul-table-content {
+  list-style: decimal;
+}
+
+.ul-table-content > li {
+  margin-left: 30px;
+}
+
+.ul-table-content > li > a {
+  padding: 4px 16px 4px 16px;
+  text-decoration: none !important;
+  display: flex;
+  align-items: center;
+  color: rgb(35, 35, 35);
+}
+
+.history-link {
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+  border-radius: 6px;
+  align-items: center;
+  background-color: rgb(249, 249, 249);
+  border: 2px solid rgb(240, 240, 240);
+  max-height: 40px;
+  padding: 12px 12px 0 12px;
+  margin: 12px 0 12px 0;
+}
+
+.history-link > ul {
+  list-style: none;
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.history-link > ul > li > a {
+  margin: 0;
+  color: rgb(43, 43, 43);
+}
+
+.active-history {
+  font-weight: bold;
+}
+
+.container-sejarah {
+  display: flex;
+  justify-content: center;
+}
+
+.body-sejarah {
+  width: 100%;
+  max-width: 1040px;
+}
+
+.share-button {
+  gap: 12px;
+  justify-content: end;
+}
+
+.share-button > a {
+  font-size: 2rem;
+}
+
+.item-facility {
+  width: 60%;
+  max-width: 320px;
+  height: 320px;
+  background-color: rgb(109, 109, 109);
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  background-position: center;
+  color: white;
+  overflow: hidden;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.item-facility:hover {
+  transform: scale(1.01);
+  background-size: 500px;
+}
+
+.text-title-facility {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.299);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.infrastruktur-container > div > span {
+  align-items: center;
+  display: flex;
+  height: fit-content;
+}
+
+.image-sambutan-kepala-sekolah {
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  min-height: 430px;
+  border-radius: 20px;
+  border: 2px solid rgb(235, 235, 235);
+}
+
+.card-image-top {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 320px;
+}
+
+.card-image-top img {
+  width: min-content;
+  height: 100%;
+}
+
+.carousel-profil-sekolah {
+  overflow: hidden;
+  max-height: 420px;
+  height: 420px;
+  position: relative;
+}
+
+.carousel-inner a{
+  color: rgb(255, 255, 255);
+}
+
+.carousel-item {
+  height: 100%;
+  max-height: 420px;
+}
+
+.carousel-item img {
+  max-height: 420px;
+  height: 100%;
+  width: min-content;
+}
+
+.profil-text-carousel {
+  position: absolute;
+  bottom: 0;
+  background-color: rgba(26, 34, 57, 0.753);
+  padding: 12px;
+}
+
+.content-text-banner-profil {
+  line-height: 4px;
+}
+
+.content-text-banner-profil h2 {
+  margin: 0;
+}
+
+.content-text-banner-profil p {
+  margin: 0;
+}
+
+.btn-category {
+  border-bottom: 2px solid black !important;
+}
+
+.btn-category-active {
+  border-top: 2px solid rgb(56, 194, 240);
+  background-color: rgb(245, 245, 245) !important;
+}
+
+.list-item-profil-secondary {
+  max-height: 320px;
+  overflow-y: scroll;
+}
+
+.list-item-profil-secondary::-webkit-scrollbar {
+  width: 0;
+}
+
+.modal-image {
+  width: 100%;
+  height: min-content;
+}
+
+.modal-content {
+  background-color: transparent !important;
+}
+
+@media only screen and (max-width: 992px) {
+  .active::after {
+    display: none;
+  }
+  .dropdown-menu {
+    width: 100%; /* Pastikan dropdown penuh di mobile */
+  }
+  .dropdown-submenu {
+    position: relative;
+  }
+  .dropdown-submenu .dropdown-menu {
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: 300px; /* Batasi tinggi agar tidak keluar layar */
+    overflow-y: auto; /* Tambahkan scroll jika menu terlalu panjang */
+    position: absolute;
+    top: 100%;
+    background-color: white;
+  }
+
+  .nav-link {
+    color: black !important;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .sambutan-div {
+    display: block !important;
+  }
+
+  .image-div {
+    width: 100%;
+    margin: 0;
+    height: 320px;
+  }
+
+  .item-div {
+    width: auto;
+    margin: 20px 12px 20px 12px !important;
+  }
+
+  .item-div > h3 {
+    max-width: none;
+  }
+
+  .item-div > .btn {
+    max-width: none;
+  }
+
+  #verticalHR {
+    display: none;
+  }
+
+  #horizontalHR {
+    display: block !important;
+  }
+
+  .col-2 {
+    width: 100%;
+    padding: 0;
+    margin: 12px 0 0 0;
+  }
+
+  .card-item {
+    margin: 12px 0px 12px 0px;
+  }
+
+  .card-body-profil {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+  }
+
+  .news-item {
+    flex-direction: column;
+  }
+
+  .news-header > h2 {
+    height: fit-content;
+    font-size: 19px;
+  }
+
+  .news-thumbnail {
+    width: 100%;
+    max-width: none;
+  }
+
+  .time-line-news > h3 {
+    font-size: 19px;
+  }
+
+  .secondary-news-div {
+    width: 100% !important;
+  }
+
+  .secondary-item-news {
+    margin: 0;
+    padding: 0;
+  }
+
+  .history-link > ul {
+    padding-left: 0px;
+  }
+
+  .history-link > ul > li > a {
+    font-size: 0.8rem;
+  }
+
+  .share-button > a {
+    font-size: 1.7rem;
+  }
+
+  .item-facility {
+    width: 100%;
+    max-width: none;
+  }
+}
